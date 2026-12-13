@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Unshakeable Leader | Six-month inner work coaching for senior leaders | Equilibria Collective</title>
+<meta name="description" content="For senior leaders who get it all done but are starting to feel the cost. A six-month, one-to-one leadership and inner work coaching program with Ella Thurston. Keep the ambition. Feel calm and lit up while you do it.">
+<meta property="og:title" content="The Unshakeable Leader">
+<meta property="og:description" content="For leaders who get it all done but are starting to feel the cost. Keep the ambition. Feel calm and lit up while you do it.">
+<meta property="og:image" content="assets/img/ella-blue-shirt.jpg">
+<link rel="icon" href="assets/logo/submark.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Delvona";src:url(assets/fonts/Delvona-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Haas Grot";src:url(assets/fonts/NeueHaasGroteskDisplay-55Roman.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Haas Grot";src:url(assets/fonts/NeueHaasGroteskDisplay-75Bold.otf) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"Biro Script";src:url(assets/fonts/BiroScriptPlus.otf) format("opentype");font-display:swap}
+
+:root{
+  --paper:#f5f2e9; --deep:#2F5A66; --ink:#1f3f48; --apricot:#fd8157; --lake:#639bab;
+  --sage:#7a9e82; --peach:#f9b497; --baby:#bbdadf; --pistachio:#cedfbb; --charcoal:#4a4a4a; --soft:#e9e5da;
+  --display:"Delvona",Georgia,serif; --body:"Haas Grot","Helvetica Neue",Arial,sans-serif; --hand:"Biro Script","Segoe Script",cursive;
+  --gutter:clamp(20px,5vw,72px); --section:clamp(80px,12vh,140px); --cols:clamp(40px,6vw,110px); --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--deep);font-family:var(--body);font-size:clamp(17px,1.15vw,19px);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
+::selection{background:var(--apricot);color:var(--ink)}
+:focus-visible{outline:2.5px solid var(--apricot);outline-offset:4px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.06;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.mark{color:var(--ink);background:linear-gradient(transparent 58%,var(--apricot) 58%,var(--apricot) 92%,transparent 92%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.on-deep .mark{background:linear-gradient(transparent 8%,var(--apricot) 8%,var(--apricot) 98%,transparent 98%);padding:0 .2em}
+.hand{font-family:var(--hand);font-weight:400;line-height:1.15;text-transform:lowercase}
+.skip{position:absolute;left:-999px;top:8px;background:var(--deep);color:var(--paper);padding:10px 16px;z-index:50}
+.skip:focus{left:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+section{scroll-margin-top:80px;position:relative}
+.eyebrow{font:700 .98rem/1.3 var(--body);margin:0 0 18px;display:block}
+.hero .eyebrow{font-size:clamp(1.5rem,2.3vw,2rem);margin-bottom:24px}
+.nw{white-space:nowrap}
+.ph{display:inline-block;font:700 .72rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:.45em .7em;border-radius:999px;border:1.5px dashed currentColor;vertical-align:middle;margin-left:.6em;opacity:.9}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.6em;font:700 1.05rem/1 var(--body);text-decoration:none;padding:1.05em 1.8em;border-radius:999px;border:0;cursor:pointer;transition:transform .5s var(--ease),box-shadow .5s var(--ease),background-color .3s}
+.btn-primary{background:var(--apricot);color:var(--ink);box-shadow:0 6px 18px -8px rgba(47,90,102,.45)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px -10px rgba(47,90,102,.5)}
+.btn-primary:active{transform:translateY(0)}
+.on-deep .btn-primary{box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
+.btn svg{width:18px;height:18px}
+.btn-quiet{background:transparent;color:inherit;border:2px solid currentColor;box-shadow:none}
+.btn-quiet:hover{transform:translateY(-2px)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.site-header.scrolled{border-bottom-color:rgba(47,90,102,.15)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px var(--gutter);max-width:1440px;margin:0 auto}
+.nav .logo img{height:22px;width:auto}
+.nav ul{display:flex;align-items:center;gap:clamp(18px,2.6vw,40px);list-style:none;margin:0;padding:0;font-size:1rem}
+.nav ul a{text-decoration:none}
+.nav ul a:not(.nav-cta):hover{text-decoration:underline}
+.nav-cta{background:var(--deep);color:var(--paper);padding:.7em 1.3em;white-space:nowrap;border-radius:999px;transition:background-color .3s}
+.nav-cta:hover{background:var(--ink)}
+.menu{display:none}
+
+/* Hero */
+.hero{padding:clamp(32px,6vh,72px) 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:var(--cols);align-items:end}
+.hero .copy{padding-bottom:clamp(48px,8vh,96px)}
+.hero h1{font-size:clamp(2.4rem,5vw,4.5rem);max-width:15ch}
+.hero .sub{font-family:var(--display);font-size:clamp(1.5rem,2.3vw,2.1rem);line-height:1.2;margin-top:24px;max-width:22ch}
+.hero .lede{margin-top:24px;max-width:50ch;color:var(--charcoal);font-size:clamp(1.05rem,1.4vw,1.3rem)}
+.hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:36px}
+.hero .cta small{color:var(--charcoal);font-size:.98rem;max-width:30ch}
+.hero .photo{position:relative;justify-self:center;width:min(100%,440px)}
+.hero .frame{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:4/5;background:var(--baby);padding:14px 14px 0}
+.hero .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:999px 999px 0 0}
+.hero .photo .hand{position:absolute;left:-36px;top:18%;font-size:1.6rem;transform:rotate(-6deg);background:var(--paper);padding:6px 12px;border-radius:8px;box-shadow:0 8px 20px -12px rgba(47,90,102,.4);max-width:13ch;text-align:center}
+.hero .horizon{height:2px;background:var(--deep)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px clamp(24px,4vw,56px);padding:26px 0;font-size:.98rem}
+@media (max-width:980px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.facts{grid-template-columns:1fr;gap:10px}}
+.hero .facts-wrap{display:block}
+.facts span{display:flex;align-items:flex-start;gap:10px}
+.facts span::before{content:"";flex:none;width:12px;height:6px;margin-top:.6em;border-radius:12px 12px 0 0;background:var(--deep)}
+
+/* Is this you */
+.recog{padding:var(--section) 0;background:var(--baby);color:var(--ink);overflow:hidden}
+.recog::before{content:"";position:absolute;left:0;top:0;width:min(46vw,560px);aspect-ratio:1;background:var(--lake);border-radius:0 0 100% 0;opacity:.18;pointer-events:none}
+.recog .wrap{position:relative;display:grid;grid-template-columns:5fr 7fr;gap:var(--cols)}
+.recog h2{font-size:clamp(2.4rem,4.6vw,4.4rem)}
+.recog .intro p{margin-top:24px;font-size:1.12em;max-width:36ch}
+.recog .intro .hand{display:block;margin-top:30px;font-size:1.75rem;transform:rotate(-3deg);color:var(--deep)}
+@media (min-width:981px){.recog .intro,.sticky{position:sticky;top:120px;align-self:start}}
+.scenes{list-style:none;margin:0;padding:0;counter-reset:s}
+.scenes li{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px 0;border-top:2px solid currentColor;font-size:1.08em}
+.scenes li:last-child{border-bottom:2px solid currentColor}
+.scenes li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:var(--display);font-size:1.3em;line-height:1.2}
+.scenes-foot{margin-top:28px;font-family:var(--display);font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.2}
+
+/* Prose beats */
+.beat{padding:var(--section) 0}
+.beat .wrap{display:grid;grid-template-columns:5fr 7fr;gap:var(--cols)}
+.beat h2{font-size:clamp(2.2rem,4vw,3.8rem);max-width:14ch}
+.beat .body p{max-width:58ch;color:var(--charcoal);font-size:1.08em}
+.beat .body p + p{margin-top:20px}
+.beat .pull{font-family:var(--display);color:var(--deep);font-size:clamp(1.6rem,2.6vw,2.4rem);line-height:1.2;max-width:22ch;margin-top:40px!important}
+.beat .hand{display:block;margin-top:28px;font-size:1.7rem;transform:rotate(-4deg)}
+.stories{list-style:none;margin:28px 0;padding:0;display:grid;gap:12px}
+.stories li{font-family:var(--display);font-size:clamp(1.3rem,1.9vw,1.7rem);line-height:1.2;color:var(--deep);padding-left:28px;position:relative;max-width:30ch}
+.stories li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:7px;border-radius:14px 14px 0 0;background:var(--lake)}
+.beat.why-not{padding-top:0}
+.beat.why-not .inner{border-top:2px solid var(--deep);padding-top:var(--section)}
+
+/* Before and after */
+.change{padding:var(--section) 0;background:var(--deep);color:var(--paper);overflow:hidden}
+.change::before{content:"";position:absolute;right:0;top:0;width:min(46vw,560px);aspect-ratio:1;background:var(--ink);border-radius:0 0 0 100%;opacity:.55;pointer-events:none}
+.change .wrap{position:relative}
+.change .head{display:grid;grid-template-columns:7fr 5fr;gap:var(--cols);align-items:end;margin-bottom:56px}
+.change h2{font-size:clamp(2.4rem,4.6vw,4.4rem);max-width:14ch}
+.change .head p{color:var(--soft);font-size:1.12em;max-width:42ch}
+.ba{width:100%;border-collapse:collapse}
+.ba th,.ba td{text-align:left;vertical-align:top;padding:22px 24px 22px 0;border-top:2px solid rgba(245,242,233,.35)}
+.ba tr:last-child td,.ba tr:last-child th{border-bottom:2px solid rgba(245,242,233,.35)}
+.ba thead th{font:700 .98rem var(--body);color:var(--baby);border-top:0;padding-top:0}
+.ba tbody th{font-family:var(--display);font-weight:500;font-size:1.3em;line-height:1.15;width:22%}
+.ba td.before{color:#c9d3d3;width:36%}
+.ba td.after{color:var(--paper)}
+.ba td.after::before{content:"";display:inline-block;width:12px;height:6px;border-radius:12px 12px 0 0;background:var(--peach);margin-right:10px;vertical-align:.2em}
+.change .small{margin-top:28px;font-size:.92rem;color:#d5dcdc;max-width:70ch}
+.change .hand{color:var(--peach);font-size:1.75rem;display:block;transform:rotate(-3deg);margin-top:8px}
+
+/* Phases */
+.phases{padding:var(--section) 0}
+.phases .head{display:grid;grid-template-columns:5fr 7fr;gap:var(--cols);align-items:end}
+.phases h2{font-size:clamp(2.4rem,4.6vw,4.4rem);max-width:13ch}
+.phases .head p{color:var(--charcoal);font-size:1.08em;max-width:58ch}
+.phases .head p + p{margin-top:18px}
+.arc{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,44px);margin-top:72px;align-items:end}
+.phase .dome{aspect-ratio:2/1;border-radius:999px 999px 0 0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px;font-family:var(--display);font-size:clamp(1.1rem,1.6vw,1.4rem)}
+.phase:nth-child(1) .dome{background:var(--baby);color:var(--ink);width:70%;margin:0 auto}
+.phase:nth-child(2) .dome{background:var(--lake);color:#fff;width:85%;margin:0 auto}
+.phase:nth-child(3) .dome{background:var(--deep);color:var(--paper);width:100%}
+.arc-line{grid-column:1/-1;height:2px;background:var(--deep);margin:-1px calc(-1 * var(--gutter)) 0}
+.phase-body h3{font-size:clamp(1.5rem,2.1vw,1.9rem);margin-top:4px}
+.phase-body .weeks{font-weight:700;font-size:.98rem;display:block;margin-top:24px}
+.phase-body p{margin-top:14px;color:var(--charcoal);max-width:40ch}
+.phase-body .shift{margin-top:18px;padding-top:16px;border-top:1.5px solid rgba(47,90,102,.3);color:var(--deep)}
+.phase-body .shift b{display:block;font-size:.98rem;margin-bottom:4px}
+.arc-bodies{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,44px)}
+.format{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--deep);border-bottom:2px solid var(--deep)}
+.format div{padding:24px 24px 24px 0}
+.format div + div{padding-left:24px;border-left:1.5px solid rgba(47,90,102,.3)}
+.format b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1}
+.format span{display:block;margin-top:8px;color:var(--charcoal);font-size:.98rem}
+.phases .note{margin-top:28px;font-size:.92rem;color:var(--charcoal);max-width:72ch}
+
+/* Diagnostic */
+.diag{padding:var(--section) 0;background:var(--pistachio);color:var(--deep)}
+.diag .wrap{display:grid;grid-template-columns:5fr 7fr;gap:var(--cols)}
+.diag h2{font-size:clamp(2.4rem,4.6vw,4.4rem);max-width:12ch}
+.diag .intro p{margin-top:24px;font-size:1.12em;max-width:36ch;color:var(--ink)}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.paths article{padding:0 28px 28px 0}
+.paths article + article{padding:0 0 28px 28px;border-left:2px solid var(--deep)}
+.paths .tag{display:flex;align-items:flex-end;height:90px;padding:0 16px 14px;font-family:var(--display);font-size:1.2rem;margin-bottom:22px}
+.paths article:first-of-type .tag{background:var(--deep);color:var(--paper);border-radius:100% 0 0 0;justify-content:flex-end;text-align:right;margin-left:30%}
+.paths article:last-of-type .tag{background:var(--lake);color:#fff;border-radius:0 100% 0 0;margin-right:30%}
+.paths h3{font-size:clamp(1.4rem,2vw,1.75rem)}
+.paths p{margin-top:14px;color:var(--ink);font-size:.98rem}
+.paths .fine{font-size:.88rem;color:var(--deep);opacity:.9}
+.paths .swap{margin-top:20px;padding:14px 16px;border:1.5px solid var(--deep);border-radius:10px;background:color-mix(in srgb,var(--paper) 60%,transparent);font-size:.92rem;color:var(--ink)}
+.paths .swap b{display:block;margin-bottom:2px}
+.paths-line{grid-column:1/-1;height:2px;background:var(--deep)}
+
+/* For your organisation */
+.org{padding:var(--section) 0;background:var(--baby);color:var(--ink);overflow:hidden}
+.org::before{content:"";position:absolute;left:0;top:0;width:min(46vw,560px);aspect-ratio:1;background:var(--lake);border-radius:0 0 100% 0;opacity:.18;pointer-events:none}
+.org .wrap{position:relative;display:grid;grid-template-columns:5fr 7fr;gap:var(--cols)}
+.org h2{font-size:clamp(2.4rem,4.6vw,4.4rem);max-width:12ch}
+.org .intro p{margin-top:24px;font-size:1.12em;max-width:38ch}
+.org .intro .hand{display:block;margin-top:30px;font-size:1.75rem;transform:rotate(-3deg);color:var(--deep)}
+.how{list-style:none;margin:0;padding:0}
+.how li{display:grid;grid-template-columns:minmax(150px,.8fr) 1.2fr;gap:24px;padding:22px 0;border-top:2px solid currentColor}
+.how li:last-child{border-bottom:2px solid currentColor}
+.how strong{font-family:var(--display);font-weight:500;font-size:1.3em;line-height:1.15}
+.sponsor{margin-top:40px;padding:26px 28px;border:2px solid var(--deep);border-radius:14px;background:color-mix(in srgb,var(--paper) 55%,transparent)}
+.sponsor h3{font-size:clamp(1.4rem,2vw,1.75rem)}
+.sponsor p{margin-top:12px;max-width:58ch}
+.sponsor .btn{margin-top:22px}
+
+/* About */
+.about{padding:var(--section) 0}
+.about .wrap{display:grid;grid-template-columns:5fr 7fr;gap:var(--cols);align-items:end}
+.about .photo{position:relative}
+.about .frame{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:4/5;background:var(--baby);padding:14px 14px 0}
+.about .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:999px 999px 0 0}
+.about .photo::after{content:"";position:absolute;left:-8%;right:-8%;bottom:0;height:2px;background:var(--deep)}
+.about .photo .hand{position:absolute;right:-24px;top:12%;font-size:1.6rem;transform:rotate(6deg);background:var(--paper);padding:6px 12px;border-radius:8px;box-shadow:0 8px 20px -12px rgba(47,90,102,.4);max-width:12ch;text-align:center}
+.about h2{font-size:clamp(2.4rem,4.6vw,4.4rem)}
+.about .story p{margin-top:22px;max-width:58ch;color:var(--charcoal)}
+.creds{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;font-size:.98rem}
+.creds li{padding:12px 0;border-top:1.5px solid rgba(47,90,102,.3)}
+
+/* Fit */
+.fit{padding:0 0 var(--section)}
+.fit .grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--cols);border-top:2px solid var(--deep);padding-top:var(--section)}
+.fit h2{font-size:clamp(2.1rem,3.6vw,3.4rem);max-width:12ch}
+.fit h3{font-size:clamp(1.5rem,2.1vw,1.9rem);margin-bottom:18px}
+.ticks{list-style:none;margin:0;padding:0}
+.ticks li{padding:16px 0 16px 34px;border-top:1.5px solid rgba(47,90,102,.3);position:relative;color:var(--charcoal)}
+.ticks li:last-child{border-bottom:1.5px solid rgba(47,90,102,.3)}
+.ticks li::before{content:"";position:absolute;left:0;top:1.35em;width:16px;height:8px;border-radius:16px 16px 0 0;background:var(--deep)}
+.ticks.not li::before{background:transparent;border:2px solid var(--deep);border-bottom:0;height:9px}
+.fit .care{margin-top:28px;font-size:.92rem;color:var(--charcoal);max-width:56ch}
+.fit .col + .col{margin-top:0}
+
+/* Close */
+.close{padding:var(--section) 0;background:var(--deep);color:var(--paper);overflow:hidden;text-align:center}
+.close::before{content:"";position:absolute;left:50%;bottom:0;width:min(90vw,900px);aspect-ratio:2/1;transform:translateX(-50%);background:var(--ink);border-radius:999px 999px 0 0;opacity:.55;pointer-events:none}
+.close .wrap{position:relative}
+.close .picture{font-size:clamp(1.1rem,1.5vw,1.3rem);color:var(--soft);max-width:58ch;margin:0 auto}
+.close h2{font-size:clamp(2.6rem,5.4vw,5rem);max-width:15ch;margin:40px auto 0}
+.invest{display:grid;grid-template-columns:repeat(3,1fr);max-width:900px;margin:56px auto 0;border-top:2px solid rgba(245,242,233,.35);border-bottom:2px solid rgba(245,242,233,.35);text-align:left}
+.invest div{padding:22px 22px 22px 0}
+.invest div + div{padding-left:22px;border-left:1.5px solid rgba(245,242,233,.25)}
+.invest b{display:block;font-size:.98rem;color:var(--baby)}
+.invest .price-alt{display:block;margin-top:8px;font-style:normal;font-size:.92rem;color:var(--soft)}
+.invest span{display:block;margin-top:6px;font-family:var(--display);font-size:1.3rem;line-height:1.2}
+.close .by-app{margin:48px auto 0;max-width:46ch;font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--paper)}
+.close .by-app + .cta{margin-top:24px}
+.close .cta{margin-top:48px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.close .cta small{color:var(--soft);font-size:.98rem;max-width:44ch}
+.close .hand{color:var(--peach);font-size:1.8rem;display:block;transform:rotate(-3deg);margin-top:28px}
+
+.apply-link{display:inline-block;margin-top:18px;font-weight:700;font-size:.98rem;color:var(--deep);text-decoration:underline;text-underline-offset:.25em}
+.apply-link:hover{color:var(--ink)}
+.close .btn-quiet{margin-top:10px;color:var(--paper)}
+
+/* Waitlist */
+.wait{padding:clamp(72px,10vh,120px) 0}
+.wait .wrap{max-width:900px}
+.wait h2{font-size:clamp(2rem,3.4vw,3.2rem);max-width:13ch}
+.wait p{margin-top:18px;color:var(--charcoal);max-width:48ch}
+form{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{font-weight:700;font-size:.98rem;display:block;margin-bottom:8px}
+input[type=text],input[type=email]{width:100%;font:inherit;color:var(--ink);background:#fbf9f4;border:1.5px solid rgba(47,90,102,.45);border-radius:10px;padding:14px 16px;caret-color:var(--apricot);transition:border-color .2s,box-shadow .2s}
+input::placeholder{color:#5b6b70}
+input:focus{outline:none;border-color:var(--deep);box-shadow:0 0 0 3px rgba(253,129,87,.45)}
+.err{color:#9c3416;font-size:.92rem;margin-top:6px;display:none}
+.invalid .err{display:block}
+.invalid input{border-color:#9c3416}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.form-foot small{color:var(--charcoal);font-size:.92rem}
+.sent{display:none;padding:22px;border:2px solid var(--deep);border-radius:14px}
+.sent.show{display:block}
+
+.fd-embed{min-height:120px}
+.fd-placeholder{display:flex;align-items:center;justify-content:center;min-height:120px;border:2px dashed rgba(47,90,102,.45);border-radius:14px;color:var(--charcoal);font-size:.98rem;padding:20px;text-align:center}
+.fd-note{display:block;margin-top:14px;color:var(--charcoal);font-size:.92rem}
+
+/* Footer */
+.legal-links{display:flex;gap:24px}
+.legal-links a{text-decoration:underline;text-underline-offset:.2em}
+footer{background:var(--deep);color:var(--paper);padding:72px 0 40px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start}
+footer img{height:24px;width:auto}
+footer p{margin-top:18px;color:var(--soft);max-width:34ch}
+footer h4{font:700 .98rem var(--body);margin:0 0 14px;color:var(--baby)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.legal{max-width:1240px;margin:56px auto 0;padding:22px var(--gutter) 0;border-top:1px solid rgba(245,242,233,.25);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.9rem;color:#d5dcdc}
+
+@media (prefers-reduced-motion:no-preference){
+  .phase .dome{animation:rise 1.4s var(--ease) both;animation-timeline:view();animation-range:entry 0% cover 35%}
+  @keyframes rise{from{clip-path:inset(45% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none!important}}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero .wrap,.recog .wrap,.beat .wrap,.change .head,.phases .head,.diag .wrap,.org .wrap,.about .wrap,.fit .grid,.wait .wrap{grid-template-columns:1fr}
+  .hero .copy{padding-bottom:8px}
+  .hero .photo{width:min(78%,360px)}
+  .hero .photo .hand{left:-12px;top:auto;bottom:10%}
+  .about .photo{max-width:420px}
+  .about .photo::after{left:0;right:0}
+  .arc,.arc-bodies{grid-template-columns:1fr}
+  .arc{display:none}
+  .arc-bodies .phase-body{padding-top:28px;border-top:2px solid var(--deep)}
+  .arc-bodies .phase-body + .phase-body{margin-top:28px}
+  .phase-body .weeks{margin-top:0}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav ul li:not(.keep){display:none}
+  .menu{display:block;position:relative}
+  .menu summary{list-style:none;cursor:pointer;font-weight:700;padding:.6em .2em}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu ul{position:absolute;right:0;top:calc(100% + 8px);display:grid!important;gap:4px;background:var(--paper);border:1.5px solid rgba(47,90,102,.25);border-radius:14px;padding:10px;min-width:210px;box-shadow:0 14px 30px -14px rgba(47,90,102,.45)}
+  .menu ul li{display:block!important}
+  .menu ul a{display:block;padding:10px 12px;border-radius:8px}
+  .how li{grid-template-columns:1fr;gap:6px}
+  .scenes li{grid-template-columns:40px 1fr;gap:12px}
+  .ba thead{display:none}
+  .ba,.ba tbody,.ba tr,.ba th,.ba td{display:block;width:auto!important}
+  .ba tr{border-top:2px solid rgba(245,242,233,.35);padding:18px 0}
+  .ba tr:last-child{border-bottom:2px solid rgba(245,242,233,.35)}
+  .ba th,.ba td,.ba tr:last-child td,.ba tr:last-child th{border:0;padding:4px 0}
+  .ba td.before::before{content:"Before: ";font-weight:700;color:var(--baby)}
+  .ba td.after{margin-top:6px}
+  .paths{grid-template-columns:1fr}
+  .paths article,.paths article + article{padding:0 0 28px;border-left:0}
+  .paths article + article{border-top:2px solid var(--deep);padding-top:28px}
+  .paths .tag{margin:0 0 22px!important;height:72px}
+  .format,.invest{grid-template-columns:1fr}
+  .format div + div,.invest div + div{padding-left:0;border-left:0;border-top:1.5px solid rgba(47,90,102,.3)}
+  .invest div + div{border-top-color:rgba(245,242,233,.25)}
+  .creds,.row{grid-template-columns:1fr}
+  .about .photo .hand{right:0}
+  footer .wrap{grid-template-columns:1fr}
+}
+</style>
+<!-- Flodesk universal loader (needed for the embedded waitlist form) -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() { (w[n].q = w[n].q || []).push(arguments); };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t); sm.async = true; sm.type = 'module'; sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t); sn.async = true; sn.noModule = true; sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="https://www.equilibriacollective.com.au" aria-label="Equilibria Collective home"><img src="assets/logo/logo-deepblue.svg" alt="Equilibria Collective"></a>
+    <ul>
+      <li><a href="#program">The program</a></li>
+      <li><a href="#organisation">For your organisation</a></li>
+      <li><a href="#about">About Ella</a></li>
+      <li class="keep"><a class="nav-cta" href="https://bookings.cloud.microsoft/bookwithme/user/7ba503a04f664f3eac0d280a5a5f0b03@equilibriacollective.com.au/meetingtype/r3-j8T9HeEq4jcws-dibpA2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink" target="_blank" rel="noopener">Book a call</a></li>
+      <li class="keep">
+        <details class="menu"><summary aria-label="Open menu">Menu</summary>
+          <ul>
+            <li><a href="#program">The program</a></li>
+            <li><a href="#organisation">For your organisation</a></li>
+            <li><a href="#about">About Ella</a></li>
+            <li><a href="https://www.equilibriacollective.com.au">Equilibria Collective home</a></li>
+          </ul>
+        </details>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- 1. Headline and subhead -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="copy">
+        <span class="eyebrow">The Unshakeable Leader</span>
+        <h1 id="hero-title">For leaders who get it all done but are <span class="mark">starting to feel the cost.</span></h1>
+        <p class="sub">Keep the ambition. Feel calm and lit up while you do it.</p>
+        <p class="lede">A six-month, one-to-one leadership coaching program for senior and executive leaders, with Ella Thurston.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://bookings.cloud.microsoft/bookwithme/user/7ba503a04f664f3eac0d280a5a5f0b03@equilibriacollective.com.au/meetingtype/r3-j8T9HeEq4jcws-dibpA2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink" target="_blank" rel="noopener">Book your discovery call
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <small>A free 30-minute conversation. No pressure, just an honest look at fit.</small>
+        </div>
+        <a class="apply-link" href="https://forms.cloud.microsoft/r/F2LfWrKPDs" target="_blank" rel="noopener">Already know it's for you? I'm in. Apply now &rarr;</a>
+      </div>
+      <div class="photo">
+        <div class="frame"><img src="assets/img/ella-blue-shirt.jpg" alt="Ella Thurston, founder of Equilibria Collective, sitting in a cream armchair" width="400" height="500"></div>
+        <span class="hand" aria-hidden="true">I have been exactly where you are</span>
+      </div>
+    </div>
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="wrap facts-wrap">
+      <p class="facts"><span>Six months</span><span>14 one-to-one sessions</span><span>Between-session support, Monday to Friday</span><span>Between-session reflection and implementation videos and worksheets</span><span>A leadership diagnostic</span><span>For senior managers, GMs and executives</span></p>
+    </div>
+  </section>
+
+  <!-- 2. Is this you -->
+  <section class="recog" id="is-this-you" aria-labelledby="recog-title">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="recog-title">Is this you?</h2>
+        <p>You want to keep performing at this level. You just want to enjoy it.</p>
+        <span class="hand">no judgement here. i've lived most of these</span>
+      </div>
+      <div>
+        <ol class="scenes">
+          <li>It's Sunday night and you said you'd check email for ten minutes. Ninety minutes later, dinner is cold and your head is already in Monday.</li>
+          <li>You're on holiday and you've opened the laptop "just once" every single day. You came home more tired than when you left.</li>
+          <li>You're at dinner with people you love, nodding along. In your head you're rewriting tomorrow's board paper.</li>
+          <li>You wake at 3am with your heart already going and the list already forming. By 6am you've answered four emails.</li>
+          <li>People tell you they don't know how you do it. Lately, neither do you.</li>
+          <li>You told your team to take their leave last month. You have weeks of your own banked and no plan to use them.</li>
+          <li>You're very good at your job. You can't remember the last time it made you happy.</li>
+          <li>Someone asks what you do for fun. You start talking about work.</li>
+        </ol>
+        <p class="scenes-foot">If you saw yourself in more than two of these, keep reading.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beat 2. The cost -->
+  <section class="beat" aria-labelledby="cost-title">
+    <div class="wrap">
+      <div class="sticky">
+        <h2 id="cost-title">What staying on this path costs</h2>
+      </div>
+      <div class="body">
+        <p>You've probably told yourself it will ease after this quarter, or after the next promotion. It rarely does. The role keeps growing and the pattern grows with it.</p>
+        <p>Your body has been sending signals for a while. The headaches, the racing heart and the tiredness that sleep doesn't touch get louder the longer they're ignored. The people at home get whatever is left at the end of the day, and lately that isn't much.</p>
+        <p>Your team is paying for it too. They're learning how to lead by watching you, and right now they're learning that leadership means never switching off. The leader who tells them to rest while answering emails at 11pm sends the louder message.</p>
+        <p class="pull">So how long can you keep running this way? Would you rather change it on your own terms, or wait until something forces the change?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beat 3. Why nothing has stuck -->
+  <section class="beat why-not" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="inner sticky">
+        <h2 id="why-title">Why nothing you've tried has stuck</h2>
+        <span class="hand">it was never a willpower problem</span>
+      </div>
+      <div class="inner body">
+        <p>You've tried the fixes. A new calendar system, a rule about no emails after eight, a holiday that took a week to unwind from, a meditation app you opened twice. Each one worked on the behaviour for a while. The belief driving the behaviour stayed exactly where it was.</p>
+        <p>Underneath the overwork sits a story.</p>
+        <ul class="stories">
+          <li>If I stop, things will fall apart.</li>
+          <li>I'm only as good as my last result.</li>
+          <li>If I let people down, they'll stop rating me.</li>
+        </ul>
+        <p>Until you see that story and steady the body that carries it, every time-management tip loses to it.</p>
+        <p>The Unshakeable Leader works at that level. It steadies your nervous system first, then helps you find and rewrite the stories driving you, then turns that work into how you lead your team.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Before and after -->
+  <section class="change on-deep" id="program" aria-labelledby="change-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="change-title">Still ambitious. Still high performing. <span class="mark">Finally enjoying it.</span></h2>
+        <div>
+          <p>The leader who finishes the program is still ambitious and still operating at a high level. The difference is how it feels to do it, and what their team sees them model.</p>
+        </div>
+      </div>
+      <table class="ba">
+        <caption class="sr-only" style="position:absolute;left:-9999px">How leaders describe themselves before and after The Unshakeable Leader</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Before the program</th><th scope="col">After the program</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ambition</th><td class="before">High, and fuelled by pressure and the need to prove. The goalposts keep moving.</td><td class="after">Still high, and fuelled by clarity and enjoyment. Ambitious, and enough now.</td></tr>
+          <tr><th scope="row">Switching off</th><td class="before">Work fills most nights and weekends. Downtime runs alongside a list of what is undone.</td><td class="after">The laptop goes down and stays down. Family and friends get your full attention.</td></tr>
+          <tr><th scope="row">The body</th><td class="before">Running on go. Tired, wired, often with headaches or a racing heart.</td><td class="after">Calmer in the body, with the tools to steady it on hard days and good ones.</td></tr>
+          <tr><th scope="row">The mind</th><td class="before">Fast, scattered and on edge. Jumping between tasks at speed while anxious underneath.</td><td class="after">Clear and steady. Fast when the moment needs it, and able to slow down by choice.</td></tr>
+          <tr><th scope="row">Identity</th><td class="before">The role title is most of who you are.</td><td class="after">Clear on who you are outside of work, and on what you bring to it.</td></tr>
+          <tr><th scope="row">Self-awareness</th><td class="before">Patterns run on autopilot. The same behaviours repeat however hard you try.</td><td class="after">You know the stories, beliefs and fears that drive your leadership, and can catch them in the moment.</td></tr>
+          <tr><th scope="row">Role modelling</th><td class="before">You tell the team to take leave and switch off, then struggle to do it yourself.</td><td class="after">You practise what you preach, so the standard you set is one your team can see.</td></tr>
+          <tr><th scope="row">Hard conversations</th><td class="before">Sometimes delayed or softened by an old belief you have not looked at.</td><td class="after">Held with clarity and care. Accountability lands and trust grows.</td></tr>
+          <tr><th scope="row">Structure</th><td class="before">Habits and structures slipping as the role grows.</td><td class="after">A clear, repeatable way of leading your team and running the role at the right level.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4. The three phases -->
+  <section class="phases" aria-labelledby="phases-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="phases-title">How the program gets you there</h2>
+        <div>
+          <p>The order is deliberate. You cannot change how you lead others until you understand what drives you, and you cannot do that work from a nervous system running flat out. So we steady the base first, then work on you, then turn outward to your team.</p>
+          <p>Take the leader who will not delegate. Telling them to delegate more rarely works, because underneath sits a belief that if they let go, things will fall apart. Once they see that belief and steady the body that carries it, the behaviour starts to shift.</p>
+        </div>
+      </div>
+
+      <div class="arc" aria-hidden="true">
+        <div class="phase"><div class="dome">Steady the Base</div></div>
+        <div class="phase"><div class="dome">Lead Yourself</div></div>
+        <div class="phase"><div class="dome">Lead Others</div></div>
+        <div class="arc-line"></div>
+      </div>
+      <div class="arc-bodies">
+        <article class="phase-body">
+          <span class="weeks">Phase 1. Weeks 1 to 8</span>
+          <h3>Steady the Base</h3>
+          <p>A clear North Star and the values that matter inside and outside work. Evidence-based breath practices to regulate your nervous system (both for focus and calm), used on good days as well as hard ones. Fuelling your body for long, high-accountability days. Learning to feel emotions and read what your body is signalling.</p>
+          <p class="shift"><b>What shifts</b>You know what matters to you and can steady yourself on demand. Decisions start to draw on more than the thinking mind.</p>
+        </article>
+        <article class="phase-body">
+          <span class="weeks">Phase 2. Weeks 9 to 16</span>
+          <h3>Lead Yourself</h3>
+          <p>The fears most active under pressure. The stories and beliefs beneath your leadership, rewritten where they no longer serve. The value you bring to your work and the world. The habits and structures that run your role and your time.</p>
+          <p class="shift"><b>What shifts</b>Old patterns lose their grip. You move from reactivity to considered response, at the right level of the role.</p>
+        </article>
+        <article class="phase-body">
+          <span class="weeks">Phase 3. Weeks 17 to 26</span>
+          <h3>Lead Others</h3>
+          <p>Your diagnostic debrief and a coaching approach that brings out the best in each person. Knowing what matters to your team and leaning into their strengths. Trust, accountability and the hard conversations. A compelling team vision and the structures that support it.</p>
+          <p class="shift"><b>What shifts</b>You role model what you expect. You build a high-performing team without carrying it on your own shoulders.</p>
+        </article>
+      </div>
+
+      <div class="format">
+        <div><b>6 months</b><span>Steady, structured work. Not a quick fix.</span></div>
+        <div><b>14 sessions</b><span>One-to-one with Ella, with structured work between them.</span></div>
+        <div><b>3 phases</b><span>Steady the base, lead yourself, lead others.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. The diagnostic -->
+  <section class="diag" aria-labelledby="diag-title">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="diag-title">Every leader gets a diagnostic</h2>
+        <p>Real insight into how you lead, so the work rests on evidence rather than assumption. Which one you get depends on how you come into the program.</p>
+      </div>
+      <div class="paths">
+        <article>
+          <div class="tag">Coming direct</div>
+          <h3>Ella's leadership diagnostic</h3>
+          <p>Included in the program fee. It shows where your stories and beliefs are showing up in how you lead, alongside your leadership strengths and the areas of greatest opportunity. Together, you and Ella turn the findings into a development plan.</p>
+          <p class="fine">A reflective coaching instrument, not a validated psychometric. The results belong to you and the coaching relationship.</p>
+          <p class="swap"><b>Prefer a Hogan 360?</b> You can swap to one where your organisation supports it, at cost price.</p>
+        </article>
+        <article>
+          <div class="tag">Sponsored</div>
+          <h3>The Hogan 360</h3>
+          <p>Included when your organisation sponsors your place. It is a research-based multi-rater assessment that compares how you rate yourself with ratings from your manager, peers and direct reports, so you can close the gap between your intent and your impact.</p>
+          <p class="fine">It shows how your leadership is actually experienced, including how you manage yourself under pressure. You might believe you model balance while your team sees you online at 10pm. The Hogan 360 makes that gap visible and specific, so the work on how you lead others rests on real feedback.</p>
+        </article>
+        <div class="paths-line" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. For your organisation -->
+  <section class="org" id="organisation" aria-labelledby="org-title">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="org-title">What this means for your organisation</h2>
+        <p>When you change how you lead, your whole team feels it. Research across many organisations links how a leader behaves to the mental health and performance of the people who report to them.</p>
+        <span class="hand">the investment in you reaches well past you</span>
+      </div>
+      <div>
+        <ul class="how">
+          <li><strong>A leader who stays</strong><p>You keep performing at a high level without burning through yourself. Senior leaders are expensive to develop and costly to lose.</p></li>
+          <li><strong>A team that follows your example</strong><p>When you take your leave and switch off, your team believes they can too. The standard you set becomes one they can see.</p></li>
+          <li><strong>Accountability that lands</strong><p>The hard conversations happen on time and with care. Role clarity and support improve for everyone who reports to you.</p></li>
+          <li><strong>Capability that reaches the next layer</strong><p>The way you lead becomes the model your own leaders copy.</p></li>
+        </ul>
+        <div class="sponsor">
+          <h3>Asking your organisation to sponsor you</h3>
+          <p>Many leaders ask their organisation to sponsor the program as part of their leadership development. The sponsored version includes a Hogan 360 and a short alignment conversation with your manager. Everything you explore in session stays confidential.</p>
+          <a class="btn btn-primary" href="mailto:ella@equilibriacollective.com.au?subject=The%20Unshakeable%20Leader%3A%20sponsored%20enquiry">Ask about a sponsored place
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. About Ella -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="photo">
+        <div class="frame"><img src="assets/img/ella-white-shirt.jpg" alt="Ella Thurston smiling, seated in a white shirt" width="1067" height="1600" loading="lazy"></div>
+        <span class="hand" aria-hidden="true">the whole person, not just the role</span>
+      </div>
+      <div class="story">
+        <h2 id="about-title">I've sat in the chair.</h2>
+        <p>Before coaching, I spent fifteen years in corporate roles across people and culture, operations and safety, with more than ten of them in leadership. Most recently I was Group General Manager Health and Safety for a large manufacturing and wholesaling organisation. My whole identity was tied to my title. I know what that pattern costs because I lived it.</p>
+        <p>Now I bring together training in psychology, nutrition, breathwork and inner work. I use evidence-based tools to help you build focus and energy you can sustain, and to stay calm when the pressure is on. Along the way you learn to read what your body and mind are telling you, and to define what matters most, because you won't succeed at anything if you try to focus on everything.</p>
+        <p>It treats you as a whole person, and it builds successful leadership that lasts.</p>
+        <ul class="creds">
+          <li>Bachelor of Psychological Science (Honours)</li>
+          <li>Hogan 360 certified practitioner</li>
+          <li>MNU Certified Nutritionist</li>
+          <li>Certified Inner Work Coach</li>
+          <li>Master Breathwork Instructor</li>
+          <li>Graduate, Australian Institute of Company Directors (GAICD)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Who it is for and not for -->
+  <section class="fit" aria-labelledby="fit-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="col">
+          <h2 id="fit-title" style="margin-bottom:28px">Is it the right fit?</h2>
+          <h3>This is for you if</h3>
+          <ul class="ticks">
+            <li>You are a senior manager, general manager or executive, known for high performance and getting things done.</li>
+            <li>You have just stepped into a bigger role, or you have held one for years and notice your habits and structures starting to slip.</li>
+            <li>You lead with balance on paper, and you know your own example does not yet match the standard you set.</li>
+            <li>You want to look honestly at what sits underneath how you lead, and you are ready for six months of steady work.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3 style="margin-top:clamp(0px,6vw,78px)">It is not the right fit if</h3>
+          <ul class="ticks not">
+            <li>You are after a quick time-management fix. This program asks more than that.</li>
+            <li>You are an emerging leader or stepping into your first leadership role. Ella offers separate options for that stage, so <a href="mailto:ella@equilibriacollective.com.au?subject=Coaching%20for%20emerging%20leaders">get in touch</a> and she will point you to the right one.</li>
+            <li>You are in acute distress, or your needs sit in clinical territory. Ella will help you find the right professional support first.</li>
+          </ul>
+          <p class="care">Inner work is coaching. It is not counselling or therapy. Every leader completes a confidential health questionnaire at onboarding. The program is open to all senior leaders, men and women alike.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Investment and next step -->
+  <section class="close on-deep" id="book" aria-labelledby="close-title">
+    <div class="wrap">
+      <p class="picture">Picture finishing a big week proud of what you delivered, then switching off for the weekend and meaning it. Picture your team taking their leave because they've watched you take yours. You stay ambitious and you keep performing at the level you're known for. The difference is that you feel calm and lit up while you do it.</p>
+      <h2 id="close-title">Lead at your best, <span class="mark">without losing yourself.</span></h2>
+
+      <div class="invest">
+        <div><b>The program</b><span>Six months, 14 one-to-one sessions</span></div>
+        <div><b>Included</b><span>Your leadership diagnostic and the work between sessions</span></div>
+        <div><b>Investment</b><span>$7,700 inc GST</span><em class="price-alt">Organisation-sponsored places: $8,000 + GST</em></div>
+      </div>
+
+      <p class="by-app">The Unshakeable Leader is by application only, so we can make sure the fit is right for both of us.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://bookings.cloud.microsoft/bookwithme/user/7ba503a04f664f3eac0d280a5a5f0b03@equilibriacollective.com.au/meetingtype/r3-j8T9HeEq4jcws-dibpA2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink" target="_blank" rel="noopener">Book your discovery call
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <small>A free 30-minute conversation about where you are now and whether The Unshakeable Leader is the right fit for you.</small>
+        <a class="btn btn-quiet" href="https://forms.cloud.microsoft/r/F2LfWrKPDs" target="_blank" rel="noopener">I'm in. Apply now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <span class="hand" aria-hidden="true">i'd love to hear where you're at</span>
+    </div>
+  </section>
+
+  <!-- 10. Group waitlist -->
+  <section class="wait" id="waitlist" aria-label="Join the group program waitlist">
+    <div class="wrap">
+        <!-- Flodesk inline form: "Ribbon banner", adds to the segment "The Unshakeable Leader". Its heading and text are set in Flodesk. -->
+        <div class="fd-embed" id="fd-form-6b1de5f00ef47052feeb840f"></div>
+        <script>
+          window.fd('form', {
+            formId: '6b1de5f00ef47052feeb840f',
+            containerEl: '#fd-form-6b1de5f00ef47052feeb840f'
+          });
+        </script>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/logo/logo-landscape-paper.svg" alt="Equilibria Collective">
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul>
+        <li><a href="https://bookings.cloud.microsoft/bookwithme/user/7ba503a04f664f3eac0d280a5a5f0b03@equilibriacollective.com.au/meetingtype/r3-j8T9HeEq4jcws-dibpA2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink" target="_blank" rel="noopener">Book a discovery call</a></li>
+        <li><a href="mailto:ella@equilibriacollective.com.au">ella@equilibriacollective.com.au</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal"><span>&copy; <span id="yr">2026</span> Equilibria Collective</span><span class="legal-links"><a href="https://www.equilibriacollective.com.au/privacy">Privacy policy</a><a href="https://www.equilibriacollective.com.au/websiteterms">Website terms</a></span></div>
+</footer>
+
+<script>
+  const header=document.querySelector('.site-header');
+  const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>8);
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+
+</script>
+</body>
+</html>
